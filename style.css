@@ -1,0 +1,143 @@
+.navbar {
+  background: #0d0d0d;
+}
+
+.nav-link {
+  color: #aaa !important;
+}
+
+.nav-link:hover {
+  color: #00e5ff !important;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+  background: #0f0f0f;
+}
+
+.hero-section {
+  padding: 120px 0 80px;
+}
+
+.hello {
+  color: #00e5ff;
+  letter-spacing: 3px;
+}
+
+.hero-title {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.hero-sub {
+  color: #9aa0a6;
+}
+
+.social a {
+  color: #00e5ff;
+  margin-right: 15px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.profile-img {
+  width: 260px;
+  border-radius: 10px;
+  border: 2px solid #00e5ff;
+}
+
+.section-title {
+  margin-bottom: 40px;
+}
+
+.portfolio {
+  padding: 60px 0;
+}
+
+.project {
+  background: #121212;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.project-img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.skills span {
+  background: #1f1f1f;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin: 4px;
+  display: inline-block;
+  font-size: 12px;
+}
+
+.skills-section {
+  padding: 60px 0;
+}
+
+.badge-list span {
+  background: #1f1f1f;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin: 4px;
+  display: inline-block;
+  font-size: 12px;
+}
+.custom-info-btn {
+  color: #0dcaf0 !important;   /* Bootstrap info color */
+  background-color: #6c757d;   /* grey background */
+  border: none;
+}
+
+.custom-info-btn:hover,
+.custom-info-btn:focus,
+.custom-info-btn:active {
+  color: #0dcaf0 !important; 
+  background-color: #5c636a;  
+}
+
+.contact {
+  padding: 60px 0;
+}
+
+.contact-form {
+  max-width: 450px;
+  margin: auto;
+  background: #121212;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #333;
+  color: #fff;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 10px;
+  background: #00e5ff;
+  border: none;
+  color: #000;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.footer {
+  border-top: 1px solid rgb(46, 45, 45);
+  text-align: center;
+  padding: 20px;
+  color: #777;
+}
